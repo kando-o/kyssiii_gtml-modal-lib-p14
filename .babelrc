@@ -1,0 +1,5 @@
+{
+  "presets": ["@babel/preset-react"]
+}
+// Sert à dire à Babel comment transformer ton code React en JavaScript compatible pour les navigateurs ou pour Node.js.
+// @babel/preset-react : transforme mon JSX (<Modal />) en appels React.createElement.

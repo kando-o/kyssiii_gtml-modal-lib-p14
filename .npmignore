@@ -1,0 +1,8 @@
+src/
+demo/
+*.png
+*.jpg
+node_modules
+package-lock.json
+vite.config.json
+*.test.*

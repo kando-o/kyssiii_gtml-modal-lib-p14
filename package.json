@@ -1,0 +1,62 @@
+{
+	"name": "@kyssiii_gtml/modal-lib-p14",
+	"version": "1.0.4",
+	"description": "Package-modal_P14",
+	"main": "./dist/modal-lib.cjs.js",
+	"module": "./dist/modal-lib.esm.js",
+	"style": "./dist/modal-lib-p14.css",
+	"exports": {
+		".": {
+			"import": "./dist/modal-lib.esm.js",
+			"require": "./dist/modal-lib.cjs.js",
+			"style": "./dist/modal-lib-p14.css"
+		},
+		"./dist/modal-lib-p14.css": "./dist/modal-lib-p14.css"
+	},
+	"files": [
+		"dist",
+		"src"
+	],
+	"scripts": {
+		"build": "rollup -c",
+		"serve": "npm run build:demo && serve demo",
+		"build:demo": "rollup -c rollup.demo.config.js",
+		"dev:demo": "rollup -c rollup.demo.config.js --watch"
+	},
+	"keywords": [
+		"react",
+		"modal",
+		"component",
+		"p14"
+	],
+	"author": "KANDO",
+	"license": "MIT",
+	"devDependencies": {
+		"@babel/core": "^7.24.0",
+		"@babel/preset-env": "^7.24.0",
+		"@babel/preset-react": "^7.27.1",
+		"@rollup/plugin-babel": "^6.0.4",
+		"@rollup/plugin-commonjs": "^28.0.3",
+		"@rollup/plugin-node-resolve": "^16.0.1",
+		"@rollup/plugin-replace": "^6.0.2",
+		"postcss": "^8.5.3",
+		"postcss-scss": "^4.0.9",
+		"rollup": "^4.12.1",
+		"rollup-plugin-livereload": "^2.0.5",
+		"rollup-plugin-peer-deps-external": "^2.2.4",
+		"rollup-plugin-postcss": "^4.0.2",
+		"rollup-plugin-scss": "^4.0.1",
+		"rollup-plugin-serve": "^3.0.0",
+		"sass": "^1.88.0",
+		"serve": "^14.2.4"
+	},
+	"peerDependencies": {
+		"react": "^18.0.0 || ^19.0.0",
+		"react-dom": "^18.0.0 || ^19.0.0",
+		"react-router-dom": ">=6.0.0"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"type": "module"
+}
